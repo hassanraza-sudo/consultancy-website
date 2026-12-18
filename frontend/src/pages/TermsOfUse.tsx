@@ -55,7 +55,7 @@ const TermsOfUse = () => {
         If you have questions about these Terms of Use, please contact us:
       </p>
       <ul className="list-disc list-inside mb-4">
-        <li>Email: info@studien-route.com</li>
+        <li>Email: info@studien-route.de</li>
         <li>Phone: +49 1575 5661506</li>
         <li>Address: Berlin, Germany</li>
       </ul>

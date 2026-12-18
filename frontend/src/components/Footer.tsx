@@ -70,7 +70,7 @@ const Footer = () => {
             </li>
             <li className="flex items-center">
               <Mail className="h-4 w-4 mr-2 text-sky-400" />
-              info@studien-route.com
+              info@studien-route.de
             </li>
             <li className="flex items-center">
               <MapPin className="h-4 w-4 mr-2 text-sky-400" />
